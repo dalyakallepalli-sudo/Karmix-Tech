@@ -1,9 +1,15 @@
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { GoogleGenAI } from "@google/genai";
 import { env } from "../config/env";
 import { AppError } from "../middleware/errorHandler";
 
-const genAI = new GoogleGenerativeAI(env.geminiApiKey);
-const MODEL_NAME = "gemini-1.5-flash";
+const ai = new GoogleGenAI({ apiKey: env.geminiApiKey });
+
+// gemini-2.5-flash: current (as of writing) stable, low-latency model with
+// strong reasoning for structured JSON generation. Model names get
+// deprecated/shut down periodically — if generation starts failing with a
+// "model not found" style error, check https://ai.google.dev/gemini-api/docs/models
+// for the current stable model list and update this constant.
+const MODEL_NAME = "gemini-2.5-flash";
 
 /**
  * Strips markdown code fences that Gemini sometimes wraps JSON in,
@@ -23,10 +29,17 @@ export const generateText = async (prompt: string): Promise<string> => {
     throw new AppError("Gemini API key is not configured on the server.", 500);
   }
   try {
-    const model = genAI.getGenerativeModel({ model: MODEL_NAME });
-    const result = await model.generateContent(prompt);
-    return result.response.text();
+    const response = await ai.models.generateContent({
+      model: MODEL_NAME,
+      contents: prompt,
+    });
+    const text = response.text;
+    if (!text) {
+      throw new AppError("AI returned an empty response. Please try again.", 502);
+    }
+    return text;
   } catch (err) {
+    if (err instanceof AppError) throw err;
     console.error("[AI SERVICE] Gemini call failed:", err);
     throw new AppError("AI generation failed. Please try again shortly.", 502);
   }
