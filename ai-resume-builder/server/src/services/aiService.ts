@@ -4,12 +4,12 @@ import { AppError } from "../middleware/errorHandler";
 
 const ai = new GoogleGenAI({ apiKey: env.geminiApiKey });
 
-// gemini-2.5-flash: current (as of writing) stable, low-latency model with
+// gemini-flash-latest: current (as of writing) stable, low-latency model with
 // strong reasoning for structured JSON generation. Model names get
 // deprecated/shut down periodically — if generation starts failing with a
 // "model not found" style error, check https://ai.google.dev/gemini-api/docs/models
 // for the current stable model list and update this constant.
-const MODEL_NAME = "gemini-2.5-flash";
+const MODEL_NAME = "gemini-flash-latest";
 
 /**
  * Strips markdown code fences that Gemini sometimes wraps JSON in,
@@ -38,7 +38,9 @@ export const generateText = async (prompt: string): Promise<string> => {
       throw new AppError("AI returned an empty response. Please try again.", 502);
     }
     return text;
-  } catch (err) {
+  } catch (err
+
+  ) {
     if (err instanceof AppError) throw err;
     console.error("[AI SERVICE] Gemini call failed:", err);
     throw new AppError("AI generation failed. Please try again shortly.", 502);
