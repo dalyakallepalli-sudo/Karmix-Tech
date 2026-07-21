@@ -25,6 +25,24 @@ export const resumeService = {
       .post<{ analysis: ATSAnalysis }>("/resume/analyze", { resumeText, jobDescription })
       .then((r) => r.data.analysis),
 
-  exportPdfUrl: (id: string) => `${api.defaults.baseURL}/resume/${id}/export/pdf`,
-  exportDocxUrl: (id: string) => `${api.defaults.baseURL}/resume/${id}/export/docx`,
+  downloadPdf: async (id: string, filename: string) => {
+    const res = await api.get(`/resume/${id}/export/pdf`, { responseType: "blob" });
+    triggerBlobDownload(res.data, `${filename}.pdf`);
+  },
+
+  downloadDocx: async (id: string, filename: string) => {
+    const res = await api.get(`/resume/${id}/export/docx`, { responseType: "blob" });
+    triggerBlobDownload(res.data, `${filename}.docx`);
+  },
 };
+
+function triggerBlobDownload(blob: Blob, filename: string) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}

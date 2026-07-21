@@ -75,12 +75,12 @@ export default function HistoryPage() {
               </div>
               <p className="mb-4 text-xs text-slate-400">Updated {new Date(r.updatedAt).toLocaleDateString()}</p>
               <div className="mt-auto flex flex-wrap gap-2">
-                <a href={resumeService.exportPdfUrl(r._id)} target="_blank" rel="noreferrer" className="btn-secondary px-3 py-1.5 text-xs">
-                  <Download className="h-3.5 w-3.5" /> PDF
-                </a>
-                <a href={resumeService.exportDocxUrl(r._id)} target="_blank" rel="noreferrer" className="btn-secondary px-3 py-1.5 text-xs">
-                  <Download className="h-3.5 w-3.5" /> DOCX
-                </a>
+                <button onClick={() => resumeService.downloadPdf(r._id, r.title)} className="btn-secondary px-3 py-1.5 text-xs">
+  <Download className="h-3.5 w-3.5" /> PDF
+</button>
+<button onClick={() => resumeService.downloadDocx(r._id, r.title)} className="btn-secondary px-3 py-1.5 text-xs">
+  <Download className="h-3.5 w-3.5" /> DOCX
+</button>
                 <button onClick={() => rename(r)} className="btn-secondary px-3 py-1.5 text-xs">Rename</button>
                 <button onClick={() => duplicate(r)} className="btn-secondary px-3 py-1.5 text-xs"><Copy className="h-3.5 w-3.5" /></button>
                 <Button variant="danger" onClick={() => remove(r._id)} className="px-3 py-1.5 text-xs">
