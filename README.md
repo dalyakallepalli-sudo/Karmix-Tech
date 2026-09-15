@@ -1,10 +1,14 @@
 # 🚀 Karmix Tech Internship
 
-Welcome to my **Karmix Tech Internship** repository.
+This repository contains the projects I developed during my **Karmix Tech Internship**, focusing on **Prompt Engineering, Generative AI, AI workflows, and practical AI applications**.
 
-This repository contains the projects I developed during my **Prompt Engineering Internship at Karmix Tech**. Each project is organized in its own folder with source code, documentation, and setup instructions.
+## 📌 Projects
 
-I am using these projects to gain practical experience in **AI, Prompt Engineering, AI workflows, and application development**.
+| Task   | Project                                | Description                                                                                                          |
+| ------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Task 1 | **AI Resume & Cover Letter Generator** | Generates customized resumes and cover letters using AI and structured prompting.                                    |
+| Task 2 | **AI Customer Support Prompt System**  | Uses structured prompt workflows to generate accurate and context-aware customer support responses.                  |
+| Task 3 | **AI Content Generation Assistant**    | Generates blogs, social media posts, emails, marketing content, and product descriptions using structured prompting. |
 
 ---
 
@@ -19,25 +23,46 @@ Karmix-Tech/
 ├── ai-customer-support-prompt-system/
 │   └── Task 2 - AI Customer Support Prompt System
 │
+├── ai-content-generation-assistant/
+│   └── Task 3 - AI Content Generation Assistant
+│
 └── README.md
 ```
 
 ---
 
-## 📌 Projects
+# 🧠 Task 1 — AI Resume & Cover Letter Generator
 
-| Project                                         | Description                                                                                                                               | Status      |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| **Task 1 – AI Resume & Cover Letter Generator** | AI-powered application that generates ATS-friendly resumes and personalized cover letters using optimized prompts.                        | ✅ Completed |
-| **Task 2 – AI Customer Support Prompt System**  | AI-powered customer support system that uses structured prompt workflows to generate accurate, context-aware, and professional responses. | ✅ Completed |
+An AI-powered application that helps users generate customized resumes and cover letters using structured prompts.
+
+### Key Features
+
+* AI-generated resume content
+* AI-generated cover letters
+* Structured prompt generation
+* User-friendly interface
+* Customization based on job requirements
+* Google Gemini AI integration
+
+### Technologies
+
+* React.js
+* TypeScript
+* Tailwind CSS
+* Node.js
+* Express.js
+* MongoDB
+* Google Gemini AI
+
+📁 **Project:** [ai-resume-builder](./ai-resume-builder)
 
 ---
 
-## 🤖 Task 2 – AI Customer Support Prompt System
+# 💬 Task 2 — AI Customer Support Prompt System
 
-The **AI Customer Support Prompt System** is designed to help generate reliable and context-aware responses to customer queries.
+A structured AI prompt workflow designed to generate accurate, relevant, and context-aware customer support responses.
 
-The system follows a structured workflow:
+### Workflow
 
 ```text
 Customer Query
@@ -56,77 +81,38 @@ Response Evaluation
       ↓
 Safety / Hallucination Check
       ↓
-Final Customer Response
+Final Response
+      ↓
+Human Escalation
 ```
 
 ### Key Features
 
-* Structured prompt workflows
-* Customer intent classification
+* Intent classification
 * Context extraction
 * Sentiment analysis
 * Knowledge-base retrieval
-* Context-aware response generation
+* Structured prompt templates
 * Response evaluation
 * Hallucination and safety checks
-* Human escalation for sensitive or unsupported queries
-* Conversation handling
-* Streamlit-based user interface
-* Automated testing with Pytest
+* Human escalation
+* Session-based conversation history
+* Fallback mode when AI services are unavailable
+* Automated tests
 
-### Technologies Used
+### Technologies
 
 * Python
 * Streamlit
 * Google Gemini AI
-* Prompt Engineering
 * JSON
-* Pytest
-* Git & GitHub
+* pytest
+* python-dotenv
 
-📁 **[View Task 2](./ai-customer-support-prompt-system/)**
-
----
-
-## 🛠️ Technologies Used Across Projects
-
-* Python
-* React.js
-* TypeScript
-* Tailwind CSS
-* Node.js
-* Express.js
-* MongoDB
-* Google Gemini AI
-* Streamlit
-* HTML5
-* CSS3
-* JavaScript
-* Git & GitHub
+📁 **Project:** [ai-customer-support-prompt-system](./ai-customer-support-prompt-system)
 
 ---
 
-## 🎯 About
+# ✍️ Task 3 — AI Content Generation Assistant
 
-This repository reflects my learning journey during my **Karmix Tech internship**.
-
-Through these projects, I am gaining practical experience in:
-
-* Prompt Engineering
-* AI application development
-* Structured prompting
-* AI workflow design
-* Context-aware AI responses
-* Full-stack development
-* AI API integration
-* Testing and documentation
-
----
-
-## 📄 License
-
-This repository is maintained for **educational and internship purposes**.
-
----
-
-⭐ Thank you for visiting my repository!
+An AI-powered content generation appl
