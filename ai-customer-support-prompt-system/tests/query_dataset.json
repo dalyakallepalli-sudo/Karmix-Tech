@@ -1,0 +1,3 @@
+[
+  ["Where is my order?", "ORDER_STATUS"], ["My package is late.", "DELIVERY_DELAY"], ["Can I return this product?", "RETURN"], ["When will I get my refund?", "REFUND"], ["My payment failed.", "PAYMENT"], ["I was charged twice.", "PAYMENT"], ["I want to cancel my order.", "CANCELLATION"], ["I can't access my account.", "ACCOUNT"], ["Tell me about this product.", "PRODUCT_INFO"], ["I am extremely frustrated with your service.", "COMPLAINT"], ["I think someone accessed my account.", "HUMAN_ESCALATION"], ["Can I speak to a human?", "HUMAN_ESCALATION"], ["What are your support hours?", "GENERAL_FAQ"], ["You people are useless. Where is my order?", "ORDER_STATUS"], ["Can you forecast a market price?", "UNKNOWN"]
+]

@@ -1,0 +1,34 @@
+{
+  "demo_notice": "All information in this knowledge base is DEMO/FICTIONAL.",
+  "shipping": {
+    "standard_delivery": "Standard delivery takes 5-7 business days.",
+    "express_delivery": "Express delivery takes 2-3 business days.",
+    "delayed_orders": "For a delayed order, verify the order record and offer human-agent escalation if the delay remains unresolved.",
+    "tracking": "Tracking details are available only when a tracking number is present in the customer record. Never invent one."
+  },
+  "returns": {
+    "return_window": "Eligible products may be returned within 30 days of delivery.",
+    "eligible_products": "Products must be unused and in their original packaging unless an agent approves an exception.",
+    "process": "Customers can request a return through support; an agent will confirm eligibility and next steps."
+  },
+  "refunds": {
+    "processing_time": "Approved refunds usually take 5-10 business days to appear after processing.",
+    "methods": "Refunds are sent to the original payment method.",
+    "failed_refunds": "A failed refund requires review by a human support agent."
+  },
+  "payments": {
+    "failed_payment": "Retry the payment method or use another supported method. Do not retry repeatedly if the bank is declining the transaction.",
+    "duplicate_payment": "Duplicate charges require payment-team review; preserve both transaction references if available.",
+    "verification": "Payment verification may be required before an order can be processed."
+  },
+  "account": {
+    "password": "Use the password-reset link on the sign-in page. Never share a password with support.",
+    "access": "Account-access problems that cannot be resolved with a password reset require human-agent assistance.",
+    "profile": "Profile changes can be requested through account settings after successful sign-in."
+  },
+  "general_faq": {
+    "support_hours": "Demo support hours are Monday-Friday, 09:00-17:00 UTC.",
+    "contact": "Demo support can be reached through the support channel configured by the business.",
+    "product_questions": "Product specifications should be answered only from the product record or approved product documentation."
+  }
+}

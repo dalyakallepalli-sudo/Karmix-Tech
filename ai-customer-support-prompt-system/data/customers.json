@@ -1,0 +1,38 @@
+[
+  {
+    "customer_id": "CUS-1001",
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@example.demo",
+    "order_id": "ORD-1001",
+    "product": "Wireless Headphones",
+    "order_date": "2026-09-01",
+    "order_status": "Delayed",
+    "expected_delivery": "2026-09-04",
+    "payment_status": "Paid",
+    "previous_support_interactions": ["Customer reported a delivery delay on 2026-09-08."]
+  },
+  {
+    "customer_id": "CUS-1002",
+    "name": "Amina Okafor",
+    "email": "amina.okafor@example.demo",
+    "order_id": "ORD-1002",
+    "product": "Ergonomic Keyboard",
+    "order_date": "2026-09-10",
+    "order_status": "Processing",
+    "expected_delivery": "2026-09-17",
+    "payment_status": "Paid",
+    "previous_support_interactions": []
+  },
+  {
+    "customer_id": "CUS-1003",
+    "name": "Diego Martinez",
+    "email": "diego.martinez@example.demo",
+    "order_id": "ORD-1003",
+    "product": "USB-C Dock",
+    "order_date": "2026-09-05",
+    "order_status": "Delivered",
+    "expected_delivery": "2026-09-09",
+    "payment_status": "Paid",
+    "previous_support_interactions": ["Customer asked about return eligibility."]
+  }
+]
