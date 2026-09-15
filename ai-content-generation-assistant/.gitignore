@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+**pycache**/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# Keep these tracked
+!README.md
+!prompts/
+!services/
+!tests/
+!docs/
+!data/

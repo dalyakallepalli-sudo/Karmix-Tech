@@ -1,0 +1,51 @@
+{
+  "Blog": {
+    "topic": "Learning Python for beginners",
+    "audience": "Students and career switchers",
+    "tone": "Informative",
+    "length": "Medium",
+    "keywords": "python, coding, fundamentals, practice",
+    "additional_instructions": "Explain it simply and use beginner-friendly examples."
+  },
+  "Instagram Caption": {
+    "topic": "Hydrating skincare routine",
+    "audience": "Young women and skincare enthusiasts",
+    "tone": "Friendly",
+    "length": "Short",
+    "keywords": "glow, hydration, skincare, self-care",
+    "platform": "Instagram",
+    "additional_instructions": "Make it warm, fun, and engaging."
+  },
+  "LinkedIn Post": {
+    "topic": "Completing an internship in AI",
+    "audience": "Hiring managers and peers",
+    "tone": "Professional",
+    "length": "Medium",
+    "keywords": "AI, learning, internship, growth",
+    "additional_instructions": "Highlight learning and perseverance."
+  },
+  "Marketing Copy": {
+    "topic": "Student productivity app",
+    "audience": "College students",
+    "tone": "Persuasive",
+    "length": "Medium",
+    "keywords": "focus, productivity, planning, study",
+    "additional_instructions": "Keep the claims realistic and honest."
+  },
+  "Professional Email": {
+    "topic": "Requesting a product demo meeting",
+    "audience": "Potential client",
+    "tone": "Professional",
+    "length": "Medium",
+    "keywords": "meeting, collaboration, demo, solutions",
+    "additional_instructions": "Keep the email polished and concise."
+  },
+  "Product Description": {
+    "topic": "Reusable stainless steel water bottle",
+    "audience": "Travelers and eco-conscious buyers",
+    "tone": "Informative",
+    "length": "Medium",
+    "keywords": "hydration, eco-friendly, travel, reusable",
+    "additional_instructions": "Avoid inventing technical specifications."
+  }
+}

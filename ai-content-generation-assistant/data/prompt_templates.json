@@ -1,0 +1,26 @@
+{
+  "Blog": {
+    "title": "Generate a blog post",
+    "structure": ["Title", "Introduction", "Main sections", "Conclusion"]
+  },
+  "Instagram Caption": {
+    "title": "Generate an Instagram caption",
+    "structure": ["Hook", "Body", "CTA", "Hashtags"]
+  },
+  "LinkedIn Post": {
+    "title": "Generate a LinkedIn post",
+    "structure": ["Hook", "Main content", "CTA", "Hashtags"]
+  },
+  "Marketing Copy": {
+    "title": "Generate marketing copy",
+    "structure": ["Headline", "Benefits", "Value proposition", "CTA"]
+  },
+  "Professional Email": {
+    "title": "Generate a professional email",
+    "structure": ["Subject line", "Greeting", "Body", "CTA", "Closing"]
+  },
+  "Product Description": {
+    "title": "Generate a product description",
+    "structure": ["Introduction", "Features", "Benefits", "CTA"]
+  }
+}
