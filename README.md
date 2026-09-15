@@ -115,4 +115,119 @@ Human Escalation
 
 # ✍️ Task 3 — AI Content Generation Assistant
 
-An AI-powered content generation appl
+An AI-powered content generation application that uses **structured prompting techniques** to create different types of content based on user requirements.
+
+### Supported Content Types
+
+* 📝 Blog Posts
+* 📱 Instagram Captions
+* 💼 LinkedIn Posts
+* 📢 Marketing Copy
+* 📧 Professional Emails
+* 🛍️ Product Descriptions
+
+### Structured Prompt Workflow
+
+```text
+User Input
+    ↓
+Input Validation
+    ↓
+Content Type Detection
+    ↓
+Context Preparation
+    ↓
+Prompt Template Selection
+    ↓
+Structured Prompt Construction
+    ↓
+Gemini Content Generation
+    ↓
+Content Quality Evaluation
+    ↓
+Final Content
+```
+
+### Key Features
+
+* Multiple content generation types
+* Structured prompt templates
+* Custom target audience
+* Tone selection
+* Content length control
+* Keywords and additional instructions
+* Prompt preview
+* AI-generated content evaluation
+* Content improvement option
+* Session history
+* Safety and hallucination prevention
+* Fallback handling
+* Automated testing
+
+### Prompt Structure
+
+The application uses structured prompts containing:
+
+```text
+ROLE
+CONTEXT
+TASK
+TARGET AUDIENCE
+TONE
+REQUIREMENTS
+CONSTRAINTS
+OUTPUT FORMAT
+QUALITY CRITERIA
+```
+
+### Technologies
+
+* Python
+* Streamlit
+* Google Gemini AI
+* python-dotenv
+* JSON
+* pytest
+
+📁 **Project:** [ai-content-generation-assistant](./ai-content-generation-assistant)
+
+---
+
+# 🛠️ Skills Demonstrated
+
+Through these projects, I worked with:
+
+* Prompt Engineering
+* Structured Prompting
+* Generative AI
+* Google Gemini API
+* AI Workflow Design
+* Context-Aware AI Responses
+* Content Generation
+* AI Response Evaluation
+* Hallucination Prevention
+* Python
+* Streamlit
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* JSON
+* Git & GitHub
+* Software Testing
+
+---
+
+# 🎯 Internship Learning
+
+During this internship, I gained practical experience in designing structured prompts, developing AI-powered applications, creating multi-step AI workflows, evaluating generated responses, and integrating Generative AI into real-world applications.
+
+---
+
+## 👩‍💻 Author
+
+**Dalya Kallepalli**
+
+B.Tech — Artificial Intelligence & Data Science
+
+GitHub: [@dalyakallepalli-sudo](https://github.com/dalyakallepalli-sudo)
